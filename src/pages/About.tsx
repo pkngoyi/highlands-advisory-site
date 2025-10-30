@@ -9,7 +9,7 @@ const About = () => {
       <main className="py-24">
         <div className="container mx-auto px-6 max-w-4xl">
           <h1 className="font-serif text-5xl md:text-6xl font-bold mb-8 text-foreground">
-            About McCarthy Highlands Corp
+            About McCarthy
           </h1>
           
           <div className="space-y-8 text-lg text-muted-foreground leading-relaxed">

@@ -6,27 +6,27 @@ const services = [
   {
     title: "Business Planning & Corporate Development",
     description: "Comprehensive strategic planning, business model development, corporate restructuring, and growth strategy formulation. We help you build the roadmap for sustainable success.",
-    priceRange: "Starting at $15,000"
+    priceRange: "Contact us for pricing"
   },
   {
     title: "Financing Strategy & Investor Readiness",
     description: "Capital structure planning, financial modeling, pitch deck development, and investor readiness assessments. We position your business to attract the right capital partners.",
-    priceRange: "Starting at $20,000"
+    priceRange: "Contact us for pricing"
   },
   {
     title: "Operational Efficiency",
     description: "Process optimization, organizational design, performance management systems, and operational excellence initiatives. We help you do more with less.",
-    priceRange: "Starting at $12,000"
+    priceRange: "Contact us for pricing"
   },
   {
     title: "International Expansion & Export Advisory",
     description: "Market entry strategy, export planning, cross-border operations, and international partnership development. We guide you through the complexities of global growth.",
-    priceRange: "Starting at $18,000"
+    priceRange: "Contact us for pricing"
   },
   {
     title: "Marketing & Growth Enablement",
     description: "Go-to-market strategy, brand positioning, customer acquisition planning, and growth acceleration programs. We help you reach and convert your ideal customers.",
-    priceRange: "Starting at $10,000"
+    priceRange: "Contact us for pricing"
   }
 ];
 

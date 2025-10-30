@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import logo from "@/assets/mccarthy-logo.png";
 
 const Navigation = () => {
   const location = useLocation();
@@ -17,8 +18,8 @@ const Navigation = () => {
     <nav className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
       <div className="container mx-auto px-6">
         <div className="flex h-20 items-center justify-between">
-          <Link to="/" className="font-serif text-2xl font-semibold text-primary">
-            McCarthy Highlands Corp
+          <Link to="/" className="flex items-center">
+            <img src={logo} alt="McCarthy" className="h-12" />
           </Link>
           
           <div className="hidden md:flex items-center gap-8">

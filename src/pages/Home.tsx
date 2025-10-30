@@ -13,11 +13,13 @@ const Home = () => {
         {/* Hero Section */}
         <section className="relative h-[90vh] flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0">
-            <img 
-              src={heroImage} 
-              alt="Executive boardroom" 
-              className="w-full h-full object-cover opacity-40"
-            />
+            <div className="w-full h-full animate-hero-zoom">
+              <img 
+                src={heroImage} 
+                alt="Executive boardroom" 
+                className="w-full h-full object-cover opacity-40"
+              />
+            </div>
             <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background" />
           </div>
           
