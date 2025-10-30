@@ -17,10 +17,10 @@ const Home = () => {
               <img 
                 src={heroImage} 
                 alt="Executive boardroom" 
-                className="w-full h-full object-cover opacity-40"
+                className="w-full h-full object-cover opacity-70"
               />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background" />
+            <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/40 to-background/80" />
           </div>
           
           <div className="relative z-10 container mx-auto px-6 text-center">
