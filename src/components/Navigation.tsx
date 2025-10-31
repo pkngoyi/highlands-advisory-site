@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
-import logo from "@/assets/mccarthy-logo.png";
+import Wordmark from "@/components/Wordmark";
 
 const Navigation = () => {
   const location = useLocation();
@@ -19,7 +19,7 @@ const Navigation = () => {
       <div className="container mx-auto px-6">
         <div className="flex h-20 items-center justify-between">
           <Link to="/" className="flex items-center">
-            <img src={logo} alt="McCarthy" className="h-12" />
+            <Wordmark className="text-2xl md:text-3xl" />
           </Link>
           
           <div className="hidden md:flex items-center gap-8">
