@@ -27,7 +27,7 @@ const Results = () => {
                 Series A Preparation
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Comprehensive investor readiness program including financial modeling, pitch development, and strategic positioning. Client successfully raised target capital within 6 months.
+                Comprehensive investor readiness program including financial modeling, pitch development, and strategic positioning.
               </p>
             </Card>
 

@@ -27,8 +27,11 @@ const Home = () => {
             <h1 className="font-serif text-5xl md:text-7xl font-bold mb-6 text-foreground">
               Strategy. Funding. Execution.
             </h1>
-            <p className="text-xl md:text-2xl text-muted-foreground mb-12 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-muted-foreground mb-6 max-w-3xl mx-auto">
               Boutique advisory for businesses that need to move with confidence.
+            </p>
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-12 max-w-4xl mx-auto">
+              McCarthy Highlands Corp is a boutique strategic advisory firm based in Edmonton, Alberta. We help businesses with business planning and corporate development, financing strategy and investor readiness, operational efficiency, international expansion and export advisory, and marketing and growth enablement. We work with a limited number of clients, most of whom come to us through referrals from trusted professional networks.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
@@ -61,6 +64,57 @@ const Home = () => {
                 <h3 className="font-serif text-2xl font-semibold text-primary mb-4">Operational Excellence</h3>
                 <p className="text-muted-foreground">
                   Optimize operations and drive growth with proven frameworks and hands-on guidance.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ Section */}
+        <section className="py-24">
+          <div className="container mx-auto px-6 max-w-4xl">
+            <h2 className="font-serif text-4xl md:text-5xl font-bold mb-12 text-center text-foreground">
+              Frequently Asked Questions
+            </h2>
+            <div className="space-y-10">
+              <div>
+                <h3 className="font-serif text-2xl font-semibold text-primary mb-4">
+                  What does McCarthy Highlands Corp do?
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  McCarthy Highlands Corp is a boutique strategic advisory firm in Edmonton, Alberta. It advises on business planning, financing strategy and investor readiness, operational efficiency, international expansion and export, and marketing and growth.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-serif text-2xl font-semibold text-primary mb-4">
+                  Who does the firm work with?
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Businesses from emerging growth companies to established enterprises facing complex strategic challenges. The firm keeps a limited client roster and works mainly through referrals.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-serif text-2xl font-semibold text-primary mb-4">
+                  How does an engagement work?
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Every engagement follows a structured five-step process that begins with a discovery assessment and a formal retainer agreement.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-serif text-2xl font-semibold text-primary mb-4">
+                  How is pricing set?
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Each engagement is scoped to the client's needs, so pricing is discussed in consultation.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-serif text-2xl font-semibold text-primary mb-4">
+                  Where is the firm located?
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  McCarthy Highlands Corp is located at 121-9704 39 Avenue, Edmonton, Alberta, T6E 6M7.
                 </p>
               </div>
             </div>
